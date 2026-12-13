@@ -1,4 +1,3 @@
-$ cat > /tmp/README.generated.md <<'EOF'
 # Manajemen Sumber Daya Sistem Operasi
 
 Simulasi manajemen **main memory** dan **mass storage** untuk mata kuliah Sistem Operasi. Program dibuat dengan C++ dan dijalankan melalui terminal. Masukan berupa NPM 10 digit digunakan untuk menghasilkan ukuran proses dan antrean permintaan silinder secara dinamis.
