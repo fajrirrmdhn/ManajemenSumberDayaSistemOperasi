@@ -59,7 +59,7 @@ g++ main.cpp -o simulasi.exe
 Saat program dijalankan, masukkan NPM yang terdiri tepat dari 10 digit angka.
 
 ```text
-Masukkan 10 digit NPM: 2400000001
+Masukkan 10 digit NPM: 25170510XX
 ```
 
 Program akan:
@@ -110,11 +110,3 @@ Program menampilkan:
 - **FCFS:** melayani permintaan disk sesuai urutan kedatangan.
 - **SSTF:** melayani permintaan terdekat dari posisi head saat ini.
 - **Seek Distance:** jarak perpindahan head antara silinder awal dan tujuan.
-
-## Lisensi
-
-Lisensi belum ditetapkan pada repositori ini.
-EOF
-SHA=$(gh api repos/fajrirrmdhn/ManajemenSumberDayaSistemOperasi/contents/README.md --jq '.sha')
-CONTENT=$(base64 -w0 /tmp/README.generated.md)
-gh api --method PUT repos/fajrirrmdhn/ManajemenSumberDayaSistemOperasi/contents/README.md -f message='docs: lengkapi README proyek' -f content="$CONTENT" -f sha="$SHA" -f branch=main --jq '{commit:.commit.sha, content:.content.path}'
